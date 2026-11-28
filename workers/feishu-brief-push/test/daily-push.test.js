@@ -106,10 +106,13 @@ test("scheduled push sends four stacked sections with individually collapsed ite
       const panel = items[itemIndex];
       assert.equal(panel.tag, "collapsible_panel");
       assert.equal(panel.expanded, false);
-      assert.match(panel.header.title.content, /查看详情/);
-      assert.ok(panel.header.title.content.startsWith("**" + item.title.replace("-", "\\-") + "**"));
+      assert.deepEqual(panel.header.title, {
+        tag: "markdown",
+        content: "**" + item.title.replace("-", "\\-") + "**",
+      });
       assert.doesNotMatch(JSON.stringify(panel.header), /动态正文|官方来源|source\.example|\d{4}-\d{2}-\d{2}/);
       assert.equal(panel.header.icon_position, "right");
+      assert.equal(panel.header.icon.token, "down-small-ccm_outlined");
       assert.equal(panel.header.icon_expanded_angle, 180);
       assert.equal(panel.elements[0].content, item.description.replace("-", "\\-"));
       assert.ok(panel.elements[1].content.includes("[官方来源](" + item.sourceUrl + ")"));
@@ -162,7 +165,7 @@ test("an incomplete issue is retried rather than sending fewer than twelve items
 
 test("folded details preserve source dates, escape markup and reject unsafe source URLs", async (t) => {
   const sections = makeSections();
-  sections[0].items[0].title = "标题 [测试]\n<at id=all>";
+  sections[0].items[0].title = "一个在普通宽度卡片上可能换行的完整长标题 [测试]\n<at id=all>";
   sections[0].items[0].description = "MondayLab 的原文 <script>";
   sections[0].items[0].sourceDateLabel = "2026-06 · 最近官方参考";
   sections[0].items[0].sourceUrl = "https://source.example/article(a)";
@@ -173,7 +176,7 @@ test("folded details preserve source dates, escape markup and reject unsafe sour
   const f = fixture(t, { sections });
   assert.equal((await (await f.run()).json()).deliveryMode, "text_card");
   const [, monthly, undated, unnamed] = f.cards[0].body.elements[0].columns[0].elements;
-  assert.ok(monthly.header.title.content.startsWith("**标题 \\[测试\\] &lt;at"));
+  assert.equal(monthly.header.title.content, "**一个在普通宽度卡片上可能换行的完整长标题 \\[测试\\] &lt;at id=all\\>**");
   assert.doesNotMatch(monthly.header.title.content, /<at|最近官方参考|\n/);
   assert.match(monthly.elements[0].content, /坐标原点研究室.*&lt;script/);
   assert.ok(monthly.elements[1].content.includes("2026\\-06 · 最近官方参考"));

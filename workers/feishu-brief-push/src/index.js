@@ -600,7 +600,7 @@ function buildBriefSection(section, sectionIndex, detailUrl) {
         vertical_align: "top",
         background_style: "cus-0",
         padding: "12px",
-        vertical_spacing: "8px",
+        vertical_spacing: "4px",
         elements: [
           { tag: "markdown", content: `<text_tag color='blue'>${number}</text_tag> **${briefCardText(section.name)}**` },
           ...section.items.map((item, itemIndex) => buildBriefItemPanel(
@@ -628,8 +628,9 @@ function buildBriefItemPanel(item, readerUrl) {
     padding: "6px 0px 4px 0px",
     vertical_spacing: "4px",
     header: {
-      title: { tag: "markdown", content: `**${title}** <font color='blue'>查看详情</font>` },
-      icon: { tag: "standard_icon", token: "down-small-ccm_outlined", color: "blue", size: "14px 14px" },
+      title: { tag: "markdown", content: `**${title}**` },
+      padding: "6px 0px",
+      icon: { tag: "standard_icon", token: "down-small-ccm_outlined", color: "blue", size: "16px 16px" },
       icon_position: "right",
       icon_expanded_angle: 180,
     },
