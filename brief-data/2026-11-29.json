@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-29",
+  "weekday": "星期日",
+  "opening": "韩国 GS 为东海智算中心动工，OpenCode 在桌面版内置浏览器。",
+  "insight": "CareTree 保存历次照护草案，EvoLink-Bench 则把保存状态和复用经验分开测试。保留历史只解决了「找得到」；下一步要看人或 Agent 能否找到合适的旧版本，并判断哪些内容仍然适用。",
+  "methodNote": "收录 11 月 22 日至 28 日的 12 条一手信息。联想条目以 OpenAI 帮助文档更新为准；小鹏为展台演示，MANGIRO 为活动披露；EvoLink-Bench 为预印本，Together AI 为团队实验。",
+  "homepage": {
+    "headline": "韩国 GS 动工建设智算中心，OpenCode 内置桌面浏览器",
+    "summary": "东海 AI 数据中心开工，OpenCode 把网页带进桌面应用，Fovia 将医学影像 SDK 文档与示例接入 MCP。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "PC Distribution · Desktop Browser · Session History"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Retail Demonstration · Care Drafts · Property Services"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Data Center Construction · Tactile Robotics · Training and Tools"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "SDK Documentation · Low-resource Translation · Workflow Evaluation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "PC Distribution · Desktop Browser · Session History",
+      "items": [
+        {
+          "title": "联想为部分 Windows 商用电脑预装 ChatGPT",
+          "description": "OpenAI 帮助文档确认，符合条件的联想电脑可从开始菜单打开出厂预装的 ChatGPT。入口更靠近拿到电脑后的第一步，但不代表所有联想机型都已覆盖。",
+          "sourceName": "OpenAI 帮助中心",
+          "sourceUrl": "https://help.openai.com/en/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc",
+          "sourceDateLabel": "2026-11-22",
+          "company": "联想",
+          "topicCluster": "chatgpt-oem-desktop-distribution",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "OpenCode 给桌面版加入内置浏览器",
+          "description": "OpenCode 2.4.0 把网页放进桌面应用，保留标签页和浏览器配置，重启后可以继续。用户能在编程对话旁打开相关网页，少在两个应用之间切换。",
+          "sourceName": "OpenCode",
+          "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.4.0",
+          "sourceDateLabel": "2026-11-23",
+          "company": "OpenCode",
+          "topicCluster": "coding-desktop-integrated-browser",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "千问办公优化桌面任务侧栏和会话列表",
+          "description": "千问办公更新桌面客户端，减少历史会话多时的重复查询，并把远控会话列表改为分页读取。积累较多任务的用户不必每次打开列表都等全量扫描。",
+          "sourceName": "千问办公",
+          "sourceUrl": "https://docs.qwenwork.cn/release-notes/desktop",
+          "sourceDateLabel": "2026-11-28",
+          "company": "阿里巴巴",
+          "topicCluster": "desktop-session-list-performance",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Retail Demonstration · Care Drafts · Property Services",
+      "items": [
+        {
+          "title": "小鹏在广州车展演示 IRON 机器人接待",
+          "description": "小鹏在车展展台用多台 IRON 机器人接待访客、介绍车辆并回答产品问题。它展示了销售和引导流程，但不等于机器人已经在常规门店上岗。",
+          "sourceName": "小鹏汽车",
+          "sourceUrl": "https://rss.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html",
+          "sourceDateLabel": "2026-11-27",
+          "company": "小鹏汽车",
+          "topicCluster": "robotics-customer-service-demonstration",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "日本 CareTree 为养老照护文案增加版本历史",
+          "description": "CareTree 为养老设施版最多保留 5 份 AI 辅助生成的照护草案，护理经理可找回旧稿再修改。该功能计划于 12 月扩至更多照护服务版本。",
+          "sourceName": "Good Tree",
+          "sourceUrl": "https://prtimes.jp/a/?c=22742&f=d22742-34-9de26cbc76bc13d98aa8ba3775b7bcc6.pdf&r=34",
+          "sourceDateLabel": "2026-11-26",
+          "company": "Good Tree",
+          "topicCluster": "care-plan-draft-revision",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "日本房产平台 MANGIRO 披露多语种 AI 用法",
+          "description": "MANGIRO 的运营方 KINAKO 在东京分享如何用 AI 与不同语言的客户沟通，并整理房源建议。应用覆盖咨询到推荐两个环节，未披露转化率变化。",
+          "sourceName": "极光 / 东京活动公告",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/27/3411160/0/en/aurora-mobile-opens-ai-in-action-global-roadshow-in-tokyo-tackling-the-enterprise-ai-adoption-gap.html",
+          "sourceDateLabel": "2026-11-27",
+          "company": "KINAKO",
+          "topicCluster": "multilingual-property-consultation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Data Center Construction · Tactile Robotics · Training and Tools",
+      "items": [
+        {
+          "title": "韩国 GS 在东海开工建设 1.2 吉瓦 AI 数据中心",
+          "description": "韩国科技信息通信部披露，GS 在东海市举行 1.2 吉瓦级 AI 数据中心开工仪式。项目从合作计划进入建设阶段，新增算力仍要等分期完工。",
+          "sourceName": "韩国科技信息通信部",
+          "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791260",
+          "sourceDateLabel": "2026-11-28",
+          "company": "GS Holdings",
+          "topicCluster": "donghae-data-center-groundbreaking",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Lute 披露两轮共 2000 万美元融资",
+          "description": "Lute 披露种子前轮和种子轮共融资 2000 万美元，研发能同时利用视觉和触觉的机器人模型。它关注的不只是找准商品，还包括抓住时如何用力。",
+          "sourceName": "Lute",
+          "sourceUrl": "https://www.lute.one/news/seed",
+          "sourceDateLabel": "2026-11-25",
+          "company": "Lute",
+          "topicCluster": "tactile-robot-model-funding",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Every 宣布获得 1750 万美元 A 轮融资",
+          "description": "Every 宣布由 IA Ventures 领投 1750 万美元 A 轮，业务涵盖 AI 内容、软件和企业培训。资金押注的不只是工具订阅，也包括帮团队把工具用起来。",
+          "sourceName": "Every",
+          "sourceUrl": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+          "sourceDateLabel": "2026-11-25",
+          "company": "Every",
+          "topicCluster": "ai-software-and-team-training-funding",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "SDK Documentation · Low-resource Translation · Workflow Evaluation",
+      "items": [
+        {
+          "title": "Fovia 为医学影像 SDK 发布 MCP 编码助手",
+          "description": "Fovia 把医学影像 SDK 文档与可运行示例接入 MCP，开发助手可定位对应接口和代码模板。它缩短的是工程资料检索路径，不是影像判读流程。",
+          "sourceName": "Fovia",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/11/28/3411547/0/en/fovia-launches-f-a-s-t-ai-coding-copilot-to-enable-rapid-development-of-medical-imaging-applications.html",
+          "sourceDateLabel": "2026-11-28",
+          "company": "Fovia",
+          "topicCluster": "medical-imaging-sdk-retrieval",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Together AI 测试给 Qwen3.8-27B 补老挝语",
+          "description": "Together AI 用 Kimi 的译文带动 Qwen3.8-27B 学习英语到老挝语翻译。团队把泰语样本一并纳入训练，检验补一门语言时能否保住原有能力。",
+          "sourceName": "Together AI",
+          "sourceUrl": "https://www.together.ai/blog/distilling-kimi-into-qwen",
+          "sourceDateLabel": "2026-11-26",
+          "company": "Together AI",
+          "topicCluster": "low-resource-language-adaptation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "EvoLink-Bench 测试 Agent 能否复用以往经验",
+          "description": "研究团队发布一组前后依赖的任务，分开记录当场重试、长期状态更新和后续复用。写入记忆不会自动提高下一题成绩，后续任务才是验证。",
+          "sourceName": "EvoLink-Bench 作者 / arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2611.34400",
+          "sourceDateLabel": "2026-11-25",
+          "company": "EvoLink-Bench",
+          "topicCluster": "cross-task-experience-evaluation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-11-27T22:03:57.128Z",
-  "latest": "2026-11-28",
-  "issueCount": 160,
+  "generatedAt": "2026-11-28T22:02:20.391Z",
+  "latest": "2026-11-29",
+  "issueCount": 161,
   "issues": [
+    {
+      "date": "2026-11-29",
+      "weekday": "星期日",
+      "headline": "韩国 GS 动工建设智算中心，OpenCode 内置桌面浏览器",
+      "summary": "东海 AI 数据中心开工，OpenCode 把网页带进桌面应用，Fovia 将医学影像 SDK 文档与示例接入 MCP。",
+      "opening": "韩国 GS 为东海智算中心动工，OpenCode 在桌面版内置浏览器。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-11-29.json",
+      "legacyUrl": "briefs/2026-11-29.html"
+    },
     {
       "date": "2026-11-28",
       "weekday": "星期六",
