@@ -111,6 +111,7 @@ test("scheduled push sends four stacked sections with individually collapsed ite
         content: "**" + item.title.replace("-", "\\-") + "**",
       });
       assert.doesNotMatch(JSON.stringify(panel.header), /动态正文|官方来源|source\.example|\d{4}-\d{2}-\d{2}/);
+      assert.equal(panel.header.padding, undefined, "Feishu uses native fold header padding");
       assert.equal(panel.header.icon_position, "right");
       assert.equal(panel.header.icon.token, "down-small-ccm_outlined");
       assert.equal(panel.header.icon_expanded_angle, 180);

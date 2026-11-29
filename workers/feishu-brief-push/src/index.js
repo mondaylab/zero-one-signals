@@ -629,7 +629,6 @@ function buildBriefItemPanel(item, readerUrl) {
     vertical_spacing: "4px",
     header: {
       title: { tag: "markdown", content: `**${title}**` },
-      padding: "6px 0px",
       icon: { tag: "standard_icon", token: "down-small-ccm_outlined", color: "blue", size: "16px 16px" },
       icon_position: "right",
       icon_expanded_angle: 180,
