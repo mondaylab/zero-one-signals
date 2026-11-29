@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-11-28T22:02:20.391Z",
-  "latest": "2026-11-29",
-  "issueCount": 161,
+  "generatedAt": "2026-11-29T22:03:19.797Z",
+  "latest": "2026-11-30",
+  "issueCount": 162,
   "issues": [
+    {
+      "date": "2026-11-30",
+      "weekday": "星期一",
+      "headline": "富士胶片计划接入语音写报告，AWS 公测新一代转写",
+      "summary": "影像阅片系统准备接入语音报告，AWS 在俄亥俄公测转写模型，法国 Korben 融资扩建机器人车队软件。",
+      "opening": "富士胶片计划接入语音写报告，AWS 公测新一代语音转写。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-11-30.json",
+      "legacyUrl": "briefs/2026-11-30.html"
+    },
     {
       "date": "2026-11-29",
       "weekday": "星期日",

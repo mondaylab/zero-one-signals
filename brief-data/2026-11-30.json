@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-30",
+  "weekday": "星期一",
+  "opening": "富士胶片计划接入语音写报告，AWS 公测新一代语音转写。",
+  "insight": "Medusa 让获得授权的 Agent 直接改商品和订单，樹林 AI 则演示了把预订信息交接给清扫团队。识别指令只是第一步：接入真实业务时，哪些记录允许改、哪些交接需要人工确认，决定了工具能承担多少工作。",
+  "methodNote": "收录 11 月 23 日至 29 日的动态，优先采用发布方原文。Altair 融资以 CTech 报道为来源；富士胶片为拟接入，樹林 AI 为演示，AWS 转写为公测，Hugging Face 为可复现实验。",
+  "homepage": {
+    "headline": "富士胶片计划接入语音写报告，AWS 公测新一代转写",
+    "summary": "影像阅片系统准备接入语音报告，AWS 在俄亥俄公测转写模型，法国 Korben 融资扩建机器人车队软件。",
+    "mobileSections": [
+      { "name": "AI 产品前线", "summary": "Editable Video · Commerce Writes · Interactive Apps" },
+      { "name": "AI 行业现场", "summary": "Radiology Reporting · Oncology Data · Hotel Operations" },
+      { "name": "AI 资本与牌局", "summary": "Inference Optimization · Robot Fleets · Cellular Modems" },
+      { "name": "AI 能力底座", "summary": "Speech Recognition · Agent Coordination · Local Models" }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Editable Video · Commerce Writes · Interactive Apps",
+      "items": [
+        {
+          "title": "Canva 把可编辑视频生成接入聊天助手",
+          "description": "Canva 通过 MCP 把视频生成接入 Claude 和 ChatGPT，产物可以回到 Canva 继续修剪和编辑。对营销团队来说，聊天里做出的初稿可以直接交给编辑，不必从头搭素材。",
+          "sourceName": "Canva",
+          "sourceUrl": "https://www.canva.com/newsroom/news/canva-mcp-video-generation/",
+          "sourceDateLabel": "2026-11-23",
+          "company": "Canva",
+          "topicCluster": "editable-video-assistant-production",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Medusa Cloud 允许 Agent 写入电商数据",
+          "description": "Medusa Cloud 增加 MCP 写入权限，获得授权的 Agent 可以增改删商品、订单和促销数据。商家能按环境控制权限，先在测试环境验证操作，再决定是否开放生产写入。",
+          "sourceName": "Medusa Cloud",
+          "sourceUrl": "https://docs.medusajs.com/cloud/changelog#november-27-2026",
+          "sourceDateLabel": "2026-11-27",
+          "company": "Medusa",
+          "topicCluster": "commerce-agent-environment-write-access",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google Antigravity 把 MCP 应用嵌入工作区",
+          "description": "Google 介绍 Antigravity 如何在聊天、侧栏、全页视图和文件标签中打开交互式 MCP 应用。部署看板不必只回传一段文字，工程师可以留在同一工作区查看状态。",
+          "sourceName": "Google Antigravity",
+          "sourceUrl": "https://antigravity.google/blog/mcp-apps-in-antigravity",
+          "sourceDateLabel": "2026-11-24",
+          "company": "Google",
+          "topicCluster": "antigravity-embedded-interactive-apps",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Radiology Reporting · Oncology Data · Hotel Operations",
+      "items": [
+        {
+          "title": "富士胶片计划把 RADPAIR 语音报告接入阅片系统",
+          "description": "RADPAIR 与富士胶片宣布合作，拟将语音报告助手接入即将推出的 Synapse PACS 7.6。放射科医生可在同一界面阅片和修改报告，无需在两套软件之间切换。",
+          "sourceName": "RADPAIR",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+          "sourceDateLabel": "2026-11-29",
+          "company": "RADPAIR",
+          "topicCluster": "radiology-voice-reporting-in-pacs",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Tempus 与阿斯利康延长肿瘤数据合作五年",
+          "description": "Tempus 宣布与阿斯利康延长肿瘤合作，继续共享多模态数据、研究分析及临床试验网络资源。对药企来说，签下长期数据来源和试验协作渠道，比单买一个模型覆盖的环节更多。",
+          "sourceName": "Tempus AI",
+          "sourceUrl": "https://investors.tempus.com/news/news-details/2026/Tempus-Announces-Five-Year-Extension-of-Strategic-Oncology-Collaboration-with-AstraZeneca/default.aspx",
+          "sourceDateLabel": "2026-11-25",
+          "company": "Tempus",
+          "topicCluster": "oncology-data-collaboration-renewal",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "日本樹林 AI 演示酒店预订与清扫联动",
+          "description": "樹林 AI 发布酒店 Agent 演示，把预订、住客咨询和清扫维修任务接到既有酒店系统。能否少让前台手动转单，要看各酒店开放哪些接口和操作权限。",
+          "sourceName": "樹林 AI",
+          "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000039.000172424.html",
+          "sourceDateLabel": "2026-11-26",
+          "company": "Jurin AI",
+          "topicCluster": "hotel-reservation-housekeeping-handoffs",
+          "sourceTier": "primary",
+          "discoverySource": "industry-news"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Inference Optimization · Robot Fleets · Cellular Modems",
+      "items": [
+        {
+          "title": "亚马逊签约收购 Decart 推理优化技术",
+          "description": "亚马逊签约购买 Decart Optimization Stack 背后的专有技术，并计划引入其创始人及研究工程团队。交易范围是优化技术与团队，不是把 Decart 整家公司收入旗下。",
+          "sourceName": "Amazon",
+          "sourceUrl": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+          "sourceDateLabel": "2026-11-23",
+          "company": "Amazon",
+          "topicCluster": "inference-optimization-asset-purchase",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Korben 融资 1020 万欧元开发机器人车队软件",
+          "description": "法国 Korben 宣布完成 1020 万欧元种子轮，计划投入软件研发和云基础设施。它做的是车队控制软件，目标是让清洁、货架补货或接待机器人能协调工作。",
+          "sourceName": "Korben",
+          "sourceUrl": "https://www.korbenforpeople.com/assets/presse/cp/2026-11-26-korben-levee-de-fonds-en.pdf",
+          "sourceDateLabel": "2026-11-26",
+          "company": "Korben",
+          "topicCluster": "robot-fleet-software-seed",
+          "sourceTier": "primary",
+          "discoverySource": "funding-tracker"
+        },
+        {
+          "title": "Altair 融资 1 亿美元推进低功耗通信芯片量产",
+          "description": "据 CTech 报道，Altair Semiconductor 获得 1 亿美元 A 轮融资，计划推进低功耗蜂窝调制解调器量产。押注的是 AI 穿戴和边缘设备长期联网的需求，不是训练算力。",
+          "sourceName": "CTech",
+          "sourceUrl": "https://www.calcalistech.com/ctechnews/article/m3h4xzamw",
+          "sourceDateLabel": "2026-11-26",
+          "company": "Altair Semiconductor",
+          "topicCluster": "edge-device-cellular-modem-funding",
+          "sourceTier": "secondary",
+          "discoverySource": "funding-tracker"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Speech Recognition · Agent Coordination · Local Models",
+      "items": [
+        {
+          "title": "AWS 公测 Amazon Transcribe Turbo 语音转写",
+          "description": "AWS 在美国俄亥俄区域公测 Transcribe Turbo，提供批量与流式转写，英语流式功能还加入对话轮次判断。语音助手可以据此区分短暂停顿和用户说完，减少抢话。",
+          "sourceName": "AWS",
+          "sourceUrl": "https://aws.amazon.com/cn/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
+          "sourceDateLabel": "2026-11-25",
+          "company": "AWS",
+          "topicCluster": "streaming-transcription-turn-taking",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Hugging Face 发布四 Agent 协作训练示例",
+          "description": "Hugging Face 发布可复现实验，让四个共用小模型的 Agent 交换各自掌握的线索，完成结果可核验的任务。这能测试团队是否学会协作，但还不能推断到开放式复杂工作。",
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/training-swarms",
+          "sourceDateLabel": "2026-11-26",
+          "company": "Hugging Face",
+          "topicCluster": "multi-agent-shared-model-training",
+          "sourceTier": "primary",
+          "discoverySource": "developer-community"
+        },
+        {
+          "title": "PrismML 发布本地运行的 Bonsai 2.5 27B 模型",
+          "description": "PrismML 发布三值量化的 Bonsai 2.5 27B，按官方数据保持上一版约 5.9 GB 的权重体积，并改进多轮工具调用。小团队可以在本地试跑，不必把私有材料发给云端模型。",
+          "sourceName": "PrismML",
+          "sourceUrl": "https://prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b",
+          "sourceDateLabel": "2026-11-24",
+          "company": "PrismML",
+          "topicCluster": "local-ternary-tool-use-model",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
