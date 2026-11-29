@@ -604,7 +604,7 @@ function buildBriefSection(section, sectionIndex, detailUrl) {
         elements: [
           { tag: "markdown", content: `<text_tag color='blue'>${number}</text_tag> **${briefCardText(section.name)}**` },
           ...section.items.map((item, itemIndex) => buildBriefItemPanel(
-            item, `${detailUrl}#${briefItemAnchor(sectionIndex, itemIndex)}`,
+            item, itemIndex, `${detailUrl}#${briefItemAnchor(sectionIndex, itemIndex)}`,
           )),
         ],
       },
@@ -612,12 +612,13 @@ function buildBriefSection(section, sectionIndex, detailUrl) {
   };
 }
 
-function buildBriefItemPanel(item, readerUrl) {
+function buildBriefItemPanel(item, itemIndex, readerUrl) {
   const title = briefCardText(item.title.replace(/\s+/g, " "));
+  const marker = ["◆", "◇", "◈"][itemIndex];
   const links = [];
   const sourceName = stringOrNull(item.sourceName);
   const sourceUrl = briefSourceUrl(item.sourceUrl);
-  if (sourceUrl) links.push(`[${briefCardText(sourceName || "原文")}](${sourceUrl})`);
+  if (sourceUrl) links.push(`[${briefCardText(sourceName || "原文")} ↗](${sourceUrl})`);
   else if (sourceName) links.push(briefCardText(sourceName));
   const sourceDate = stringOrNull(item.sourceDateLabel);
   if (sourceDate) links.push(`<font color='grey'>${briefCardText(sourceDate)}</font>`);
@@ -634,7 +635,7 @@ function buildBriefItemPanel(item, readerUrl) {
       icon_expanded_angle: 180,
     },
     elements: [
-      { tag: "markdown", content: briefCardText(item.description) },
+      { tag: "markdown", content: `<font color='blue'>${marker}</font> ${briefCardText(item.description)}` },
       { tag: "markdown", text_size: "notation", content: links.join(" · ") },
     ],
   };

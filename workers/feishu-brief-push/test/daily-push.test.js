@@ -115,8 +115,9 @@ test("scheduled push sends four stacked sections with individually collapsed ite
       assert.equal(panel.header.icon_position, "right");
       assert.equal(panel.header.icon.token, "down-small-ccm_outlined");
       assert.equal(panel.header.icon_expanded_angle, 180);
-      assert.equal(panel.elements[0].content, item.description.replace("-", "\\-"));
-      assert.ok(panel.elements[1].content.includes("[官方来源](" + item.sourceUrl + ")"));
+      assert.equal(panel.elements[0].content,
+        `<font color='blue'>${["◆", "◇", "◈"][itemIndex]}</font> ${item.description.replace("-", "\\-")}`);
+      assert.ok(panel.elements[1].content.includes("[官方来源 ↗](" + item.sourceUrl + ")"));
       assert.ok(panel.elements[1].content.includes(date.replaceAll("-", "\\-")));
       assert.ok(panel.elements[1].content.includes("[报刊条目](" + url + ")"));
     }
@@ -184,7 +185,7 @@ test("folded details preserve source dates, escape markup and reject unsafe sour
   assert.match(monthly.elements[1].content, /article%28a%29/);
   assert.doesNotMatch(undated.elements[1].content, /<font|javascript:/);
   assert.ok(undated.elements[1].content.startsWith("官方来源 · "));
-  assert.ok(unnamed.elements[1].content.startsWith("[原文](https://source.example/unnamed)"));
+  assert.ok(unnamed.elements[1].content.startsWith("[原文 ↗](https://source.example/unnamed)"));
 });
 
 test("Feishu rejection is recorded as failed and does not trigger an image fallback", async (t) => {
