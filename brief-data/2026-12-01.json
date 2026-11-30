@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-01",
+  "weekday": "星期二",
+  "opening": "AWS 发布 Quick 办公工具，Mistral 开放视频检索模型。",
+  "insight": "Forter 把购物 Agent 带来的访问和实际订单分开统计，AWS 则把结账接口接进商家的购物助手。能推荐商品和能完成订单是两件事；用实际订单衡量，才看得出对话入口有没有带来成交。",
+  "methodNote": "收录 11 月 25 日至 30 日的 12 条发布方信息。Quick 办公工具分期预览，CloudBees 与 note 为测试版，ACR 为已公布的试点计划，Forter 数据仅覆盖自有商户网络，Nuvacore 融资尚未宣布交割。",
+  "homepage": {
+    "headline": "AWS 公布 Quick 办公工具，Mistral 开放跨模态检索模型",
+    "summary": "AWS 将在 Quick 加入文档、表格和演示，Mistral 开放用文字查找视频的模型，Nuvacore 披露数据中心 CPU 融资计划。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "AI Office Editors · Release Controls · Publishing Workflows"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Imaging Accreditation · Shopping Orders · Internal Services"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Server CPUs · Equipment Monitoring · Bioacoustics"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Multimodal Retrieval · Payment APIs · Training Safeguards"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "AI Office Editors · Release Controls · Publishing Workflows",
+      "items": [
+        {
+          "title": "AWS 为 Quick 发布文档、表格和演示工具",
+          "description": "AWS 公布 Quick Docs、Sheets 和 Slides，让员工和 Agent 在同一份文件里协作。文档预计 12 月开放预览，表格和演示还要等到明年 1 月。",
+          "sourceName": "Amazon",
+          "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "sourceDateLabel": "2026-11-30",
+          "company": "AWS",
+          "topicCluster": "quick-office-editors",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "CloudBees 公测功能开关查询助手",
+          "description": "CloudBees 开放测试版助手，开发者可用自然语言查询哪些功能开关已启用、哪些用户能访问。排查灰度发布时，团队可以少在多个后台之间切换。",
+          "sourceName": "CloudBees",
+          "sourceUrl": "https://rss.globenewswire.com/news-release/2026/11/30/3412223/0/en/cloudbees-expands-ai-powered-tools-to-help-developers-control-what-they-ship.html",
+          "sourceDateLabel": "2026-11-30",
+          "company": "CloudBees",
+          "topicCluster": "release-flag-query-assistant",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "日本 note pro 开放 AI 投稿与阅读分析测试",
+          "description": "日本内容平台 note 为企业订阅用户开放 MCP 测试，可让聊天助手录入稿件、汇总阅读数据。编辑仍决定是否发布，省下的是搬稿和抄录数据的时间。",
+          "sourceName": "note 株式会社",
+          "sourceUrl": "https://note.jp/n/n539d0c85619a",
+          "sourceDateLabel": "2026-11-25",
+          "company": "note",
+          "topicCluster": "publisher-draft-and-readership-workflow",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Imaging Accreditation · Shopping Orders · Internal Services",
+      "items": [
+        {
+          "title": "美国放射学会公布影像机构 AI 认证计划",
+          "description": "美国放射学会公布面向影像机构的 AI 认证计划，明年初先在十家机构试点。它评估医院如何测试和监测工具，因此买到合规软件不等于通过机构认证。",
+          "sourceName": "美国放射学会",
+          "sourceUrl": "https://prod.acr.org/News-and-Publications/Media-Center/2026/first-radiology-facility-ai-accreditation-program",
+          "sourceDateLabel": "2026-11-30",
+          "company": "ACR",
+          "topicCluster": "radiology-facility-ai-accreditation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Forter 发布黑五期间购物 Agent 下单看板",
+          "description": "风控服务商 Forter 在黑五购物季展示其商户网络里的 Agent 下单数据，并把实际订单与引流区分开。零售商可用它观察转化，但不能据此推算全市场。",
+          "sourceName": "Forter",
+          "sourceUrl": "https://ai.forter.com/agentic-bfcm",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Forter",
+          "topicCluster": "black-friday-agent-order-measurement",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Kellton 签约改造医疗集团的内部服务流程",
+          "description": "Kellton 宣布与一家未具名的全球医疗集团签下多年合同，将在 ServiceNow 上接入 AI 和流程自动化。项目改的是内部服务申请与交付，不是让模型做临床判断。",
+          "sourceName": "Kellton / 印度国家证券交易所",
+          "sourceUrl": "https://nsearchives.nseindia.com/corporate/KELLTONTEC_30112026101229_2611_Press_Release.pdf",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Kellton",
+          "topicCluster": "healthcare-internal-service-workflows",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Server CPUs · Equipment Monitoring · Bioacoustics",
+      "items": [
+        {
+          "title": "Nuvacore 公布超 2 亿美元 A 轮融资计划",
+          "description": "Nuvacore 宣布正敲定超 2 亿美元 A 轮，由 Coatue 领投，Arm 拟参投。它押注的是 AI 数据中心负责通用计算的 CPU，而不是替代 GPU 做模型训练。",
+          "sourceName": "Nuvacore",
+          "sourceUrl": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Nuvacore",
+          "topicCluster": "datacenter-host-cpu-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Mechademy 融资 950 万美元扩展设备监测",
+          "description": "Mechademy 宣布完成 950 万美元 A 轮，扩展面向关键旋转设备的 AI 分析平台。这类工具的价值不只是报异常，还要能让检修人员判断何时介入。",
+          "sourceName": "Mechademy",
+          "sourceUrl": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
+          "sourceDateLabel": "2026-11-25",
+          "company": "Mechademy",
+          "topicCluster": "predictive-rotating-machinery-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Synature 种子轮首关融资 500 万瑞郎",
+          "description": "瑞士 Synature 宣布种子轮首关筹得 500 万瑞郎，用于扩大智能麦克风产量并训练声学模型。连续录音配合声音识别，可以补足人工定期巡查之间的空白。",
+          "sourceName": "Synature",
+          "sourceUrl": "https://synature.ai/press",
+          "sourceDateLabel": "2026-11-25",
+          "company": "Synature",
+          "topicCluster": "acoustic-monitoring-seed-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Multimodal Retrieval · Payment APIs · Training Safeguards",
+      "items": [
+        {
+          "title": "Mistral 开放跨模态检索模型 Clipstral",
+          "description": "Mistral 公开 12 亿参数模型 Clipstral 的权重，把图像、视频和多语言文本映射到同一检索空间。素材库由此有机会用一句描述找画面，不必先为每段视频人工打标签。",
+          "sourceName": "Mistral",
+          "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Mistral",
+          "topicCluster": "shared-embedding-image-video-text",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "AWS 为 AgentCore 增加对话内结账接口",
+          "description": "AWS 为 AgentCore 新增结账接口，可连接 Stripe、PayPal 和 Amazon Pay。商家可以在已有购物助手里完成结账，不必在选好商品后再把顾客送去单独的付款页面。",
+          "sourceName": "AWS",
+          "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+          "sourceDateLabel": "2026-11-29",
+          "company": "AWS",
+          "topicCluster": "merchant-agent-payment-api",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Anthropic 推迟下一代模型预训练至少六周",
+          "description": "Anthropic 首席执行官披露，公司将下一代模型的预训练从 11 月推迟到 1 月，以加强权重安全和对齐。安全审查由此影响的是开训日期，而不仅是上线日期。",
+          "sourceName": "Dario Amodei",
+          "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Anthropic",
+          "topicCluster": "pretraining-security-schedule",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-11-29T22:03:19.797Z",
-  "latest": "2026-11-30",
-  "issueCount": 162,
+  "generatedAt": "2026-11-30T22:08:25.314Z",
+  "latest": "2026-12-01",
+  "issueCount": 163,
   "issues": [
+    {
+      "date": "2026-12-01",
+      "weekday": "星期二",
+      "headline": "AWS 公布 Quick 办公工具，Mistral 开放跨模态检索模型",
+      "summary": "AWS 将在 Quick 加入文档、表格和演示，Mistral 开放用文字查找视频的模型，Nuvacore 披露数据中心 CPU 融资计划。",
+      "opening": "AWS 发布 Quick 办公工具，Mistral 开放视频检索模型。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-01.json",
+      "legacyUrl": "briefs/2026-12-01.html"
+    },
     {
       "date": "2026-11-30",
       "weekday": "星期一",
