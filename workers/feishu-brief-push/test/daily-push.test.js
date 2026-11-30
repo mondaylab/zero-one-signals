@@ -114,9 +114,10 @@ test("scheduled push sends four stacked sections with individually collapsed ite
       assert.equal(panel.header.padding, undefined, "Feishu uses native fold header padding");
       assert.equal(panel.header.icon_position, "right");
       assert.equal(panel.header.icon.token, "down-small-ccm_outlined");
+      assert.equal(panel.header.icon.color, "blue");
       assert.equal(panel.header.icon_expanded_angle, 180);
       assert.equal(panel.elements[0].content,
-        `<font color='blue'>${["◆", "◇", "◈"][itemIndex]}</font> ${item.description.replace("-", "\\-")}`);
+        `${["◆", "◇", "◈"][itemIndex]} ${item.description.replace("-", "\\-")}`);
       assert.ok(panel.elements[1].content.includes("[官方来源 ↗](" + item.sourceUrl + ")"));
       assert.ok(panel.elements[1].content.includes(date.replaceAll("-", "\\-")));
       assert.ok(panel.elements[1].content.includes("[报刊条目](" + url + ")"));

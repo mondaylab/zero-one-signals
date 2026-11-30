@@ -635,7 +635,7 @@ function buildBriefItemPanel(item, itemIndex, readerUrl) {
       icon_expanded_angle: 180,
     },
     elements: [
-      { tag: "markdown", content: `<font color='blue'>${marker}</font> ${briefCardText(item.description)}` },
+      { tag: "markdown", content: `${marker} ${briefCardText(item.description)}` },
       { tag: "markdown", text_size: "notation", content: links.join(" · ") },
     ],
   };
