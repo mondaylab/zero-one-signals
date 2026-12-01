@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-02",
+  "weekday": "星期三",
+  "opening": "三菱日联计划把 AI 接入联络中心，亚马逊开放 Ergo 权重。",
+  "insight": "三菱日联计划先把 Agent 用在企业客户服务，ServiceNow 则把跨平台 Agent 纳入统一管理。要判断试点是否值得扩大，除了看能处理多少请求，也要看谁能接手、出问题时能否回查。",
+  "methodNote": "收录 11 月 30 日至 12 月 1 日的动态，豆包工作以凤凰网实测报道为来源，其余使用发布方原文。re:Invent 相关条目分别涉及管理界面、银行客服和模型发布；三菱日联为分阶段计划，GE 医疗为合作意向。",
+  "homepage": {
+    "headline": "三菱日联计划把 AI 接入联络中心，亚马逊开放 Ergo 权重",
+    "summary": "三菱日联拟分阶段改造联络中心，亚马逊发布可自行部署的 Ergo，Kernel 融资扩展 Agent 云浏览器。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Shared Projects · Video Production · Agent Governance"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Bank Contact Centers · On-Device Imaging · Embedded Delivery"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Cloud Backups · Browser Infrastructure · Agent Oversight"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Open Model Weights · Simulated Search · Compact Decision Models"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Shared Projects · Video Production · Agent Governance",
+      "items": [
+        {
+          "title": "Claude 向团队和企业开放新版 Projects 公测",
+          "description": "Anthropic 将新版 Projects 公测扩展到符合条件的 Team 和 Enterprise 组织。团队可以把项目工作放到同一空间，但能否启用仍取决于组织的数据保留和管理设置。",
+          "sourceName": "Claude 帮助中心",
+          "sourceUrl": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Anthropic",
+          "topicCluster": "shared-projects-enterprise-beta",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "豆包工作把即梦和短剧插件接入对话",
+          "description": "据凤凰网实测，豆包工作接入了即梦官方插件和即梦短剧创作插件，可以在对话里衔接剧本、分镜和素材生成。创作者少搬一次文件，但成片仍要逐镜检查。",
+          "sourceName": "凤凰网科技",
+          "sourceUrl": "https://tech.ifeng.com/c/8yTRNMVG8ot",
+          "sourceDateLabel": "2026-12-01",
+          "company": "字节跳动",
+          "topicCluster": "dialogue-short-drama-workflow",
+          "sourceTier": "secondary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "ServiceNow 把 AWS Agent 纳入统一管理界面",
+          "description": "ServiceNow 公布与 AWS 扩大的集成，让企业在同一界面识别并管理部署在 AWS 的 Agent。跨平台团队可以用同一处核对权限和活动，不必给每套运行环境各建一套台账。",
+          "sourceName": "ServiceNow",
+          "sourceUrl": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx",
+          "sourceDateLabel": "2026-12-01",
+          "company": "ServiceNow",
+          "topicCluster": "cross-platform-agent-governance-ui",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Bank Contact Centers · On-Device Imaging · Embedded Delivery",
+      "items": [
+        {
+          "title": "三菱日联计划分阶段把 AI 接入联络中心",
+          "description": "三菱日联银行计划为约 2500 席的联络中心引入 Amazon Connect Customer，先覆盖企业客户。先从一类客户切入，给银行留下验证客服流程和人工接手安排的空间。",
+          "sourceName": "AWS / 三菱日联",
+          "sourceUrl": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+          "sourceDateLabel": "2026-12-01",
+          "company": "三菱日联银行",
+          "topicCluster": "bank-contact-center-phased-adoption",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "GE 医疗与 DeepHealth 拟探索 X 光机内置 AI",
+          "description": "GE 医疗与 DeepHealth 宣布拟探索在 X 光设备上直接运行 AI，把结果接回现有影像流程。如果方案落地，图像可少走一次外置计算环节，但目前仍是合作路线。",
+          "sourceName": "GE 医疗",
+          "sourceUrl": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-and-deephealth-broaden-relationship-with-expansion-into-x-ray-imaging-and-further-showcase-of-thyroid-suite-at-rsna-2026",
+          "sourceDateLabel": "2026-12-01",
+          "company": "GE 医疗",
+          "topicCluster": "embedded-xray-inference-workflow",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Persistent 启动企业 Agent 驻场工程计划",
+          "description": "Persistent 宣布与微软合作，把驻场工程团队与 Microsoft Foundry 结合，帮助客户把 Agent 接入现有流程。交付重点从演示转向在客户系统内完成集成和运行。",
+          "sourceName": "Persistent / 印度国家证券交易所",
+          "sourceUrl": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_01122026133530_PSLPressReleaseDecember12026signed.pdf",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Persistent Systems",
+          "topicCluster": "embedded-delivery-engineering-program",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Cloud Backups · Browser Infrastructure · Agent Oversight",
+      "items": [
+        {
+          "title": "Eon 融资 2.5 亿美元扩展云数据平台",
+          "description": "Eon 宣布融资 2.5 亿美元，由 Georgian 领投，估值达 70 亿美元。它试图把企业备份变成可搜索、可分析的数据来源，而不只是在故障时用来恢复。",
+          "sourceName": "Eon",
+          "sourceUrl": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Eon",
+          "topicCluster": "cloud-backup-query-funding",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Kernel 融资 6000 万美元扩展 Agent 云浏览器",
+          "description": "Kernel 宣布完成 6000 万美元 B 轮，由 Lightspeed 领投，并计划扩展浏览器运行和身份接入。开发团队可以采购托管浏览器，不用自行维持大量会话。",
+          "sourceName": "Kernel",
+          "sourceUrl": "https://www.kernel.sh/blog/series-b-announcement",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Kernel",
+          "topicCluster": "managed-browser-runtime-funding",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Mint Security 披露 3500 万美元累计融资",
+          "description": "Mint Security 走出隐身状态时披露已获 3500 万美元融资，产品为企业盘点 Agent 并监测行为。企业把更多任务交给 Agent 后，审计对象也得从人扩展到自动化工具。",
+          "sourceName": "Mint Security",
+          "sourceUrl": "https://www.mint.security/blog/introducing-mint-security",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Mint Security",
+          "topicCluster": "enterprise-agent-oversight-funding",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Open Model Weights · Simulated Search · Compact Decision Models",
+      "items": [
+        {
+          "title": "亚马逊开放软件工程模型 Ergo 的权重",
+          "description": "亚马逊发布面向软件工程和 Agent 工作流的开放权重模型 Ergo，同时提供 Bedrock 托管入口。团队可以先试用托管版，再判断是否值得自建推理服务。",
+          "sourceName": "Amazon",
+          "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Amazon",
+          "topicCluster": "software-engineering-open-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Ai2 开放用模拟搜索训练的 DR Tulu 2",
+          "description": "Ai2 发布 DR Tulu 2 的权重和 DR-Anything 训练框架，用本地文档搭建模拟搜索环境。研究者可以复现训练并更换任务，不必为每次训练持续调用商业搜索接口。",
+          "sourceName": "Ai2 / Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Ai2",
+          "topicCluster": "deep-research-offline-search-training",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "T-Tech 开放五种规模的英俄判别模型",
+          "description": "T-Tech 发布五种规模的 T-Decision-1 权重，面向英语和俄语的分类、排序等判别任务。已经确定输出选项的服务可先评估小模型，不必为每次选择调用大模型。",
+          "sourceName": "T-Tech / Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/t-tech/t-decision-1",
+          "sourceDateLabel": "2026-12-01",
+          "company": "T-Tech",
+          "topicCluster": "bilingual-compact-decision-models",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
