@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03",
+  "weekday": "星期四",
+  "opening": "Discovery Loop 融资 12 亿美元，Stretch 卸货超 5000 万箱。",
+  "insight": "Akbank 在评估模型能否留在自有机房，纽约市立大学则先把预算分给教师主导的试点。能否扩展并不只看模型表现：银行要先解决数据放在哪里，大学要先知道哪些课程和岗位真的用得上。",
+  "methodNote": "收录 11 月 30 日至 12 月 2 日发布的 12 条一手信息；Stretch 数量为公司披露，Akbank 为探索，Bel-0 为研究预览，GenFocal 为新发布的研究介绍及资源。",
+  "homepage": {
+    "headline": "Discovery Loop 融资 12 亿美元，Stretch 累计卸货超 5000 万箱",
+    "summary": "Discovery Loop 完成种子轮融资，波士顿动力披露 Stretch 商业卸货里程碑，Google 将搜索历史和 AI 训练授权分开。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Search Controls · Shared Coding · Encrypted Chat"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Warehouse Unloading · Campus Pilots · On-Premises Banking"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Research Funding · Insurance Administration · Audit Software"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Model API · GPU Availability · Regional Climate"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Search Controls · Shared Coding · Encrypted Chat",
+      "items": [
+        {
+          "title": "Google 将搜索记录和 AI 训练授权分开",
+          "description": "Google 宣布逐步推出新的训练开关，用户可保留搜索记录，同时不让未来的搜索、地图和购物活动用于生成式 AI 训练。保留个性化功能，不再必须接受同一项授权。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Google",
+          "topicCluster": "search-history-training-opt-out",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Slack Code 接入 Kiro 编程助手",
+          "description": "Salesforce 宣布 Kiro 已可在 Slack Code 频道使用，团队能在同一个频道查看、讨论和修改助手提交的代码。工程经理仍可在发布前审阅和批准。",
+          "sourceName": "Salesforce",
+          "sourceUrl": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Salesforce",
+          "topicCluster": "slack-shared-kiro-review",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Belfort 开放加密聊天 Bel-0 研究预览",
+          "description": "Belfort 开放可在密文上运行推理的 Bel-0 网页预览，提示词在离开设备前加密。预览仍使用共享密钥，只适合试验，不能把它当作处理敏感资料的工具。",
+          "sourceName": "Belfort Labs",
+          "sourceUrl": "https://belfortlabs.com/blog/bel-0",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Belfort Labs",
+          "topicCluster": "encrypted-chat-research-preview",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Warehouse Unloading · Campus Pilots · On-Premises Banking",
+      "items": [
+        {
+          "title": "波士顿动力披露 Stretch 累计卸货超 5000 万箱",
+          "description": "波士顿动力称，Stretch 已在 DHL、Gap 等商业站点累计卸下超过 5000 万箱货物。固定在卸车这道工序上的机器人，已有跨客户、跨仓库的运行记录。",
+          "sourceName": "波士顿动力",
+          "sourceUrl": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Boston Dynamics",
+          "topicCluster": "commercial-robot-unloading-milestone",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "纽约市立大学资助 78 项教师主导的 AI 试点",
+          "description": "纽约市立大学公布第二轮 AI 创新基金，向 78 项教师主导项目拨款 200 万美元，覆盖新生 AI 素养和学生服务。先在具体课程和岗位试，再决定怎样推广。",
+          "sourceName": "纽约市立大学",
+          "sourceUrl": "https://www.cuny.edu/news/cuny-awards-2-million-for-second-round-of-artificial-intelligence-initiatives-brings-year-total-to-5-million/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "CUNY",
+          "topicCluster": "faculty-led-campus-ai-pilots",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "土耳其 Akbank 探索在自有机房运行 Claude",
+          "description": "AWS 披露 Akbank 等机构在探索通过 AI Factories 在自有机房运行 Claude。对受数据驻留约束的银行来说，模型部署位置会影响哪些客服和风控流程能接入。",
+          "sourceName": "Amazon",
+          "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Akbank",
+          "topicCluster": "bank-model-on-premises-evaluation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Research Funding · Insurance Administration · Audit Software",
+      "items": [
+        {
+          "title": "Discovery Loop 完成 12 亿美元种子轮融资",
+          "description": "Discovery Loop 宣布完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投。公司把 AI 用于科研和工程问题，但本次公告没有给出产品开放时间。",
+          "sourceName": "Discovery Loop",
+          "sourceUrl": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Discovery Loop",
+          "topicCluster": "automated-research-company-seed",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Cognizant 完成收购保险管理服务商 illumifin",
+          "description": "Cognizant 宣布完成对 illumifin 的收购，接手其保单及理赔管理软件与服务。它计划把 Agent 接入现有保险运营流程，而不是从零建立客户和业务入口。",
+          "sourceName": "Cognizant",
+          "sourceUrl": "https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin%2C-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Cognizant",
+          "topicCluster": "insurance-administration-acquisition",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Petual 融资 2500 万美元扩展内审测试",
+          "description": "Petual 完成 ICONIQ 领投的 2500 万美元 A 轮，将扩展内部控制测试的自动化平台。它切入的是审计人员反复查证据、记录异常的环节，不是代签审计结论。",
+          "sourceName": "Petual / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Petual",
+          "topicCluster": "internal-audit-testing-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Model API · GPU Availability · Regional Climate",
+      "items": [
+        {
+          "title": "阶跃星辰通过 API 发布 Step 5 正式版",
+          "description": "阶跃星辰把面向编程和多模态任务的 Step 5 正式版接入自家 API，价格与预览版相同。已有团队可以按原费率重新跑测试，不必先调整调用预算。",
+          "sourceName": "阶跃星辰",
+          "sourceUrl": "https://www.stepfun.com/step-5/",
+          "sourceDateLabel": "2026-12-01",
+          "company": "StepFun",
+          "topicCluster": "step5-production-api",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "AWS 正式开放搭载 Vera Rubin 的 EC2 实例",
+          "description": "AWS 宣布搭载 NVIDIA Rubin GPU 的 P7 实例与 Vera Rubin UltraServers 正式可用。训练和推理团队可以在支持区域比较租用成本及迁移开销，而不必先采购整柜硬件。",
+          "sourceName": "AWS",
+          "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+          "sourceDateLabel": "2026-12-01",
+          "company": "AWS",
+          "topicCluster": "verarubin-cloud-instance-ga",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google Research 公开 GenFocal 地区气候模拟工具",
+          "description": "Google Research 介绍并公开 GenFocal 代码，把约 150 公里的气候模拟细化为约 25 公里网格的天气序列。它用来估计地区长期风险，并非预报某一天会下多大的雨。",
+          "sourceName": "Google Research",
+          "sourceUrl": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Google Research",
+          "topicCluster": "regional-climate-probabilistic-downscaling",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
