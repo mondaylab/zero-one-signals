@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-04",
+  "weekday": "星期五",
+  "opening": "Gemini 实时语音上线，Superhuman 收购任务工具 Hoop。",
+  "insight": "Google 让用户在已有应用里用上实时语音，Meta 则给个人助手做了一台能独立联网的设备。前者省去换设备的成本，后者把入口从手机挪到实体按键。哪种入口更有用，要看手机不在手边时，用户有没有足够多的任务真的需要助手。",
+  "methodNote": "收录 12 月 1 日至 3 日的 12 条一手信息；谷歌部分翻译功能分阶段推出，bolttech 区分已开展的试点和新合作，EVA 和 MolmoWeb 2 结果为团队发布。",
+  "homepage": {
+    "headline": "Gemini 实时语音上线，Superhuman 收购任务工具 Hoop",
+    "summary": "Google 上线新一代实时语音，Superhuman 收购 Hoop，华硕披露多家医院已部署临床文书助手。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Live Voice · Personal Agents · Pocket Hardware"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Clinical Documentation · Insurance Development · Utility Service"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Task Capture · Remote Earthworks · Freight Operations"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Model Hosting · Voice Evaluation · Visual Web Agents"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Live Voice · Personal Agents · Pocket Hardware",
+      "items": [
+        {
+          "title": "Google 在 Gemini 应用上线新一代实时语音",
+          "description": "Gemini 4 Live 已在 Gemini 应用上线。基于同一模型的实时翻译也开始向翻译应用和 Google Meet 推出，但支持范围按设备、地区和使用场景而异。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Google",
+          "topicCluster": "gemini-4-live-voice-translate-launch",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "OpenAI 向全球 ChatGPT Plus 用户开放 Dots",
+          "description": "OpenAI 将个人助手 Dots 扩展到全球 Plus 用户，也向欧洲经济区、英国和瑞士开放。用户可选择连接邮件或日历来接收提醒；购物钱包目前仍限美国部分付费用户。",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "OpenAI",
+          "topicCluster": "dots-global-plus-availability",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Meta 在美国开售随身助手设备 Muse Charm",
+          "description": "Meta 把已通过 Muse 应用开售的 Muse Charm 带到美国 Meta Lab 门店，售价 299 美元。这款设备可用按键唤起助手，支持 5G，离开手机也能对话或记笔记。",
+          "sourceName": "Meta",
+          "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Meta",
+          "topicCluster": "muse-charm-us-hardware-sales",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Clinical Documentation · Insurance Development · Utility Service",
+      "items": [
+        {
+          "title": "华硕披露临床文书助手已部署于多家医院",
+          "description": "华硕披露，台北荣总等医院已部署临床 AI 助手，用于整理就诊信息、生成病历和处理其他文书。此次公布的是文书工作部署，不是诊断准确性的验证。",
+          "sourceName": "华硕",
+          "sourceUrl": "https://press.asus.com/news/press-releases/asus-spotlights-physical-ai-agentic-ai-healthcare-expo-taiwan-2026/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "ASUS",
+          "topicCluster": "clinical-documentation-assistant-deployments",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "bolttech 与 AWS、贝恩扩大保险产品开发合作",
+          "description": "bolttech 将与 AWS、贝恩一起改造从梳理需求到推出保险产品的流程。此前试点已让业务团队用 Kiro 做出可运行的原型，由工程团队负责集成、安全和发布。",
+          "sourceName": "AWS",
+          "sourceUrl": "https://press.aboutamazon.com/aws/2026/12/bolttech-accelerates-ai-powered-product-development-and-insurance-program-launches-with-aws-and-bain-company-in-new-collaboration-agreement",
+          "sourceDateLabel": "2026-12-03",
+          "company": "bolttech",
+          "topicCluster": "insurance-product-development-ai-partnership",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "德国电力商 EnBW 将 AI 接入现有客服",
+          "description": "NiCE 披露，德国电力商 EnBW 已为 EnBW 和 Yello 两个品牌部署 Cognigy，将 AI 接入现有客服体系。这是已经上线的客服项目，公告没有给出上线前后的统一成效对比。",
+          "sourceName": "NiCE",
+          "sourceUrl": "https://www.nice.com/press-releases/enbw-goes-live-with-nice-cognigy-transforming-how-energy-providers-engage-with-customers",
+          "sourceDateLabel": "2026-12-01",
+          "company": "EnBW",
+          "topicCluster": "utility-customer-service-ai-live",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Task Capture · Remote Earthworks · Freight Operations",
+      "items": [
+        {
+          "title": "Superhuman 收购任务捕捉工具 Hoop",
+          "description": "Superhuman 宣布收购 Hoop，后者能从邮件、聊天和会议中提取待办。这笔收购把任务捕捉能力纳入 Superhuman，但公告没有说这些功能已并入现有产品。",
+          "sourceName": "Superhuman",
+          "sourceUrl": "https://blog.superhuman.com/superhuman-acquires-hoop/",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Superhuman",
+          "topicCluster": "hoop-task-capture-acquisition",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "TerraFirma 融资 2.9 亿美元扩展远程施工机器人",
+          "description": "领投方 Felicis 披露，TerraFirma 完成 2.9 亿美元 B 轮融资，用于扩展土方施工设备和运营。施工设备由操作员远程控制，不能把这轮扩张等同于全自主施工。",
+          "sourceName": "Felicis",
+          "sourceUrl": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment",
+          "sourceDateLabel": "2026-12-01",
+          "company": "TerraFirma",
+          "topicCluster": "remote-earthworks-robotics-series-b",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Augment 融资 1 亿美元扩展货运运营助手",
+          "description": "领投方 Generation 披露，Augment 完成 1 亿美元 B 轮融资。旗下 Augie 面向货运和批发运营，覆盖调度、货物状态跟踪和异常处理等重复工作。",
+          "sourceName": "Generation Investment Management",
+          "sourceUrl": "https://www.generationim.com/our-thinking/news/augment-raises-100-million-series-b-to-scale-supply-chain-s-leading-agentic-ai-platform/",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Augment",
+          "topicCluster": "supply-chain-augie-series-b",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Model Hosting · Voice Evaluation · Visual Web Agents",
+      "items": [
+        {
+          "title": "智谱 GLM-5.4 接入 Mistral Cloud",
+          "description": "Mistral Cloud 已开放智谱 GLM-5.4，支持图片输入和最长 100 万 token 上下文。原本就使用 Mistral API 的团队可在同一个接口中比较模型表现。",
+          "sourceName": "Mistral AI",
+          "sourceUrl": "https://mistral.ai/news/glm-5-4/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Z.ai",
+          "topicCluster": "glm54-mistral-cloud-hosting",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "ServiceNow 将 EVA 语音评测扩展到 9 种语言",
+          "description": "ServiceNow AI 把 EVA 语音助手评测扩至 9 种语言，在各语言复用 213 个业务场景。团队发现模型排名会随语言变化，单看英语得分容易漏掉其他市场的差异。",
+          "sourceName": "ServiceNow AI",
+          "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "sourceDateLabel": "2026-12-02",
+          "company": "ServiceNow",
+          "topicCluster": "eva-multilingual-enterprise-voice-benchmark",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Ai2 发布可基于截图操作网页的 MolmoWeb 2",
+          "description": "Ai2 发布开权重网页代理 MolmoWeb 2，用截图识别页面并操作浏览器。团队公开了评测结果，不同任务集的名次不一，不能把单一基准的结果当成通用表现。",
+          "sourceName": "Ai2",
+          "sourceUrl": "https://allenai.org/blog/molmoweb2",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Ai2",
+          "topicCluster": "molmoweb2-visual-browser-agent",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
