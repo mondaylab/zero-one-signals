@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-05",
+  "weekday": "星期六",
+  "opening": "Google 开放游戏创作试验，Cognition 融资超 30 亿美元。",
+  "insight": "MiniMax 先让开发者通过 API 使用 M4，通义则直接开放 Qwen4 权重；Baseten 把企业运行开放模型本身做成了生意。对采购团队来说，能否拿到权重和能否以可接受的成本运行是两回事。先把同一批真实任务放到托管和自部署环境中比价，才知道哪种选择更合适。",
+  "methodNote": "收录 12 月 1 日至 4 日的 12 条一手信息。Pillowfort 和文档 Agent 尚处试验或公测阶段；Tech Mahindra 的 5 万人是部署计划；MiniMax M4 权重尚未开放。",
+  "homepage": {
+    "headline": "Google 开放游戏创作试验，Cognition 融资超 30 亿美元",
+    "summary": "Google Labs 推出 Pillowfort，Cognition 获得新一轮融资，通义开放 Qwen4 新模型权重。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Game Creation · Routine Controls · Document Agents"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Bank Operations · Hospital Records · IT Service Desks"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Coding Agents · Model Serving · Customer Research"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Model APIs · Open Weights · Speaker Diarization"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Game Creation · Routine Controls · Document Agents",
+      "items": [
+        {
+          "title": "Google Labs 推出游戏创作工具 Pillowfort",
+          "description": "Google Labs 开放 Pillowfort 试验，用户可以从文字、草图或社区作品开始，制作并试玩 2D 和 3D 游戏。生成的作品能继续在画布上编辑，不必每次靠提示词重做。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Google",
+          "topicCluster": "pillowfort-game-creation-experiment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Grok Bot 新增例行任务的管理面板",
+          "description": "Grok Bot 1.7 为例行任务增加独立面板，集中显示运行状态，用户按权限暂停、恢复或编辑。任务设好后不必回到聊天找旧指令，也能核对它是否还在运行。",
+          "sourceName": "Grok",
+          "sourceUrl": "https://grok.com/product/bot/changelog",
+          "sourceDateLabel": "2026-12-03",
+          "company": "xAI",
+          "topicCluster": "grok-bot-routine-management-dialog",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Superhuman 在协作文档中公测 Agent",
+          "description": "Superhuman 为部分自助订阅用户开放文档 Agent 公测，团队能在文档里添加 Agent 并分配工作。承接任务的助手和协作者用的是同一份文档，少了一次复制上下文。",
+          "sourceName": "Superhuman",
+          "sourceUrl": "https://blog.superhuman.com/introducing-agents-in-superhuman-docs/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Superhuman",
+          "topicCluster": "superhuman-docs-multiuser-agents",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Bank Operations · Hospital Records · IT Service Desks",
+      "items": [
+        {
+          "title": "泰国 CLICX 银行用 AI 辅助云运维",
+          "description": "AWS 披露，泰国数字银行 CLICX 的工程团队使用 Kiro 监测云成本、梳理系统架构并规划扩容。AI 先进入的是银行后台的工程工作，不涉及授信决定。",
+          "sourceName": "AWS",
+          "sourceUrl": "https://press.aboutamazon.com/aws/2026/12/clicx-builds-thailands-first-virtual-bank-end-to-end-on-aws-to-extend-financial-inclusion-to-gig-economy-and-informal-workers-through-secure-and-accessible-services",
+          "sourceDateLabel": "2026-12-04",
+          "company": "CLICX",
+          "topicCluster": "virtual-bank-engineering-operations-agent",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Salesforce 在日本推出面向医院的 Health Cloud",
+          "description": "Salesforce 在日本推出面向医院的 Health Cloud 方案，可按岗位权限汇集电子病历等资料，并辅助起草出院摘要。这次发布的是院内信息和文书工具，不是诊断系统。",
+          "sourceName": "Salesforce 日本",
+          "sourceUrl": "https://www.salesforce.com/jp/news/press-releases/2026/12/03/health-cloud/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Salesforce",
+          "topicCluster": "japan-hospital-health-cloud-workflow-launch",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Tech Mahindra 计划向 5 万员工部署 Gemini Enterprise",
+          "description": "Tech Mahindra 计划将 Gemini Enterprise 推向工程、运营等部门的 5 万名员工，优先处理服务台和员工自助。公司准备先在内部积累部署经验，再用到客户项目。",
+          "sourceName": "Google Cloud",
+          "sourceUrl": "https://www.googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Tech Mahindra",
+          "topicCluster": "tech-mahindra-service-desk-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Coding Agents · Model Serving · Customer Research",
+      "items": [
+        {
+          "title": "Cognition 融资超 30 亿美元扩展软件工程 Agent",
+          "description": "Cognition 宣布融资超过 30 亿美元，投后估值为 780 亿美元。公司计划把 Devin 从承担单独任务的助手扩展到能分工协作的工程 Agent；这一目标尚非已交付能力。",
+          "sourceName": "Cognition",
+          "sourceUrl": "https://cognition.com/blog/cognition-at-78b",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Cognition",
+          "topicCluster": "cognition-78b-engineering-agent-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Baseten 融资 30 亿美元扩展模型推理服务",
+          "description": "Baseten 宣布完成 30 亿美元 G 轮融资，由 Sands Capital 和 Altimeter 领投。公司押注企业将更多开放模型用到正式业务，而不仅在测试环境里试跑。",
+          "sourceName": "Baseten",
+          "sourceUrl": "https://www.baseten.co/blog/announcing-our-series-g/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Baseten",
+          "topicCluster": "baseten-series-g-inference-capacity",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Outset 融资 8000 万美元扩大 AI 用户研究业务",
+          "description": "Outset 完成由 Scale Venture Partners 领投的 8000 万美元 C 轮。公司计划扩展 AI 访谈和客户体验研究产品，也会继续开发基于真实调研的用户模拟。",
+          "sourceName": "Outset",
+          "sourceUrl": "https://outset.ai/resources/blog/outset-raises-series-c",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Outset",
+          "topicCluster": "outset-series-c-customer-research",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Model APIs · Open Weights · Speaker Diarization",
+      "items": [
+        {
+          "title": "MiniMax 先通过 API 开放 M4 模型",
+          "description": "MiniMax 发布 M4，付费用户可通过 API 等渠道使用，模型支持最长 100 万 token 上下文。权重仍待评估后发布，能在线调用还不等于能自行部署。",
+          "sourceName": "MiniMax",
+          "sourceUrl": "https://www.minimax.io/blog/m4",
+          "sourceDateLabel": "2026-12-03",
+          "company": "MiniMax",
+          "topicCluster": "minimax-m4-api-before-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "阿里通义开放 Qwen4-35B-A3B 权重",
+          "description": "阿里通义开放 Qwen4-35B-A3B 权重，模型可处理文字、图片和视频，使用 Apache 2.0 许可证。团队可在自己的环境试跑，但百万 token 上下文并不意味着普通设备都能满载运行。",
+          "sourceName": "Hugging Face / Qwen",
+          "sourceUrl": "https://huggingface.co/blog/qwen4",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Qwen",
+          "topicCluster": "qwen4-35b-a3b-open-model",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "微软发布可区分说话人的 MAI Transcribe 2.5",
+          "description": "微软发布覆盖 65 种语言的 MAI Transcribe 2.5，允许为转写提供最多一万条术语，并改进说话人区分。会议记录能否用来分派待办，既取决于字词是否准确，也取决于有没有认对人。",
+          "sourceName": "Microsoft AI",
+          "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Microsoft",
+          "topicCluster": "mai-transcribe-25-diarization",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
