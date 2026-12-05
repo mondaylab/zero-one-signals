@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-06",
+  "weekday": "星期日",
+  "opening": "购物助手 Clementine 开始测试广告，Hugging Face 开放容器仓库。",
+  "insight": "3M 要把销售团队用过的工具推给更多员工，Vortex IQ 则先把任务限定为查找漏收；Chalk 新增的基线对照能让团队同时看到正确率和成本。采购时，与其先问能覆盖多少人，不如先选一个能复核结果的流程，把人工处理和 AI 辅助放在一起比较。",
+  "methodNote": "收录 11 月 30 日至 12 月 4 日发布的 12 条一手信息。Deeta 为开发者在 Product Hunt 的展示；3M 为部署计划，釜山港和 Vortex IQ 为试点，SiPearl 广泛供货仍待 2027 年。",
+  "homepage": {
+    "headline": "Clementine 测试对话广告，Hugging Face 开放容器仓库",
+    "summary": "Instacart 将赞助商品放进购物对话，Hugging Face 开放自助容器托管，3M 计划扩大办公 AI 部署。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Shopping Ads · Workflow Drafts · Contact Notes"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Sales Operations · Port Logistics · Revenue Audits"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Content Detection · Algorithm Search · Agent-Ready Commerce"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "AI Servers · Container Registry · Agent Evaluations"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Shopping Ads · Workflow Drafts · Contact Notes",
+      "items": [
+        {
+          "title": "Instacart 在购物助手 Clementine 中测试广告",
+          "description": "Instacart 开始在购物助手 Clementine 的对话里测试赞助商品，用户询问菜谱或采购建议时可能看到广告。品牌的付费展示由搜索结果延伸到购物决策更早的一步。",
+          "sourceName": "Instacart",
+          "sourceUrl": "https://company.instacart.com/updates/instacart-ads-come-to-clementine-our-ai-shopping-assistant",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Instacart",
+          "topicCluster": "clementine-sponsored-products-in-chat",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Zapier 公测由 AI 助手创建工作流的入口",
+          "description": "Zapier 开放公测，用户可在 AI 对话里创建由事件或日程触发的工作流，并在原编辑器里继续修改。对话负责起草，执行记录和人工审批仍由 Zapier 管理。",
+          "sourceName": "Zapier",
+          "sourceUrl": "https://zapier.com/blog/agent-built-zaps/",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Zapier",
+          "topicCluster": "agent-built-zaps-public-beta",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Deeta 展示可用自然语言查询的 iPhone 通讯录",
+          "description": "Deeta 在 Product Hunt 展示了可与苹果通讯录同步的应用，用户可以记下联系人信息，再用自然语言查找。它把零散备注变成可检索记录，兼容机型还能在本机处理。",
+          "sourceName": "Deeta / Product Hunt",
+          "sourceUrl": "https://www.producthunt.com/products/deeta",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Deeta",
+          "topicCluster": "deeta-contact-notes-natural-language",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Sales Operations · Port Logistics · Revenue Audits",
+      "items": [
+        {
+          "title": "3M 计划向 3 万名员工推广 AWS Quick",
+          "description": "3M 宣布计划让 3 万名员工使用 AWS Quick，销售代表已用它搭建工作流。现有销售团队的使用经验是扩大部署的起点，不代表其他部门已达到同样效果。",
+          "sourceName": "3M",
+          "sourceUrl": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
+          "sourceDateLabel": "2026-12-03",
+          "company": "3M",
+          "topicCluster": "3m-sales-workflow-expansion",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "釜山港与两家企业签约试点仓库自动化",
+          "description": "釜山港务局与两家入驻企业签署协议，拟在仓库引入 AI 货架、自动出入库设备和统一管理系统。项目先在两家仓库验证系统能否接起来，还不是全港推广。",
+          "sourceName": "釜山港务局",
+          "sourceUrl": "https://www.busanpa.com/board/view.do?boardId=BBS_0000031&dataSid=37170&menuCd=DOM_000000105002001000",
+          "sourceDateLabel": "2026-11-30",
+          "company": "Busan Port Authority",
+          "topicCluster": "busan-port-warehouse-automation-pilot",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Vortex IQ 与 HCLTech 将试点查找收入漏收",
+          "description": "英国政府公布，Vortex IQ 将与印度 HCLTech 试用 AI 工具，查找因流程或数据差错而未收回的应收收入。这项试点可以用人工核实的漏收金额衡量结果。",
+          "sourceName": "英国政府",
+          "sourceUrl": "https://www.gov.uk/government/news/british-ai-innovators-team-up-with-leading-indian-tech-firms-to-put-ai-to-work",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Vortex IQ",
+          "topicCluster": "uk-india-revenue-leakage-pilot",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Content Detection · Algorithm Search · Agent-Ready Commerce",
+      "items": [
+        {
+          "title": "Pangram 融资 5000 万美元扩展生成内容检测",
+          "description": "Pangram 宣布完成由 a16z 领投的 5000 万美元 A 轮，计划扩展图像和视频检测。检测范围变宽，并不意味着误报已经解决，平台仍需按内容类型评估结果。",
+          "sourceName": "Pangram",
+          "sourceUrl": "https://www.pangram.com/blog/series-a",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Pangram",
+          "topicCluster": "pangram-multimodal-detection-series-a",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Hiverge 融资 4000 万美元优化企业算法",
+          "description": "Hiverge 宣布获得由 Plural 领投的 4000 万美元，将扩充产品和团队。它让 AI 按客户的私有数据和评估标准寻找算法，卖点不是换一个通用模型，而是改进既有流程。",
+          "sourceName": "Hiverge",
+          "sourceUrl": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Hiverge",
+          "topicCluster": "hiverge-algorithm-optimization-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Ora 披露种子轮和 A 轮共融资 7500 万美元",
+          "description": "Bessemer 披露，Ora 两轮合计融资 7500 万美元，方向是让网站更容易被 AI 助手读取和操作。对商家而言，商品能被助手找到和订单能在原有流程完成是两道关。",
+          "sourceName": "Bessemer Venture Partners",
+          "sourceUrl": "https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Ora",
+          "topicCluster": "ora-agent-experience-seed-series-a",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "AI Servers · Container Registry · Agent Evaluations",
+      "items": [
+        {
+          "title": "SiPearl 与 Axelera AI 发布联合推理服务器",
+          "description": "SiPearl 和 Axelera AI 发布组合 Rhea1 CPU 与 Europa 加速器的服务器，首批计划近期交付，更广泛供货安排在 2027 年。发布给本地部署多了一个选项，但规模供货仍需等候。",
+          "sourceName": "SiPearl / Axelera AI",
+          "sourceUrl": "https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf",
+          "sourceDateLabel": "2026-12-03",
+          "company": "SiPearl",
+          "topicCluster": "sipearl-axelera-rhea1-europa-server",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Hugging Face 开放 Hub 容器仓库开关",
+          "description": "Hugging Face 允许个人和组织启用容器仓库，用来托管 Docker 等 OCI 镜像。模型、数据和运行环境可以放在同一个平台，复现实验时少一个外部依赖。",
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://huggingface.co/changelog",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Hugging Face",
+          "topicCluster": "hf-hub-container-repos-self-service",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Chalk 发布可对照基线的 Agent 评测功能",
+          "description": "Chalk 发布评测工具，可在同一组任务上对比 Agent 的正确率、耗时和 token 用量。团队换模型或提示词时，可以一起看结果与成本，不必只凭一个总分决定上线。",
+          "sourceName": "Chalk",
+          "sourceUrl": "https://chalk.ai/blog/announcing-chalk-evals",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Chalk",
+          "topicCluster": "chalk-agent-evals-baseline-comparison",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
